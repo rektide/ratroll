@@ -93,13 +93,16 @@ A unified tool could manage scroll settings across all these.
 
 ## 2. Missing Features by Application
 
-| App | Missing |
-|-----|---------|
-| Niri | Per-device config, scroll acceleration, custom curves |
-| Kitty | Wheel binding to arbitrary actions |
-| WezTerm | General scroll multiplier, natural scroll toggle |
-| Ghostty | Natural scroll, wheel binding, Linux scrollbar |
-| OpenCode | Natural scroll, wheel binding, web app scroll config |
+| Feature | Niri | Kitty | WezTerm | Ghostty | OpenCode |
+|---------|:----:|:-----:|:-------:|:-------:|:--------:|
+| Per-device config | Missing | - | - | - | N/A |
+| Scroll acceleration | Missing | Wayland only | Missing | Missing | TUI only |
+| Custom accel curves | Missing | Missing | Missing | Missing | Missing |
+| Natural scroll toggle | Supported | Supported (via neg) | Missing | Missing | Missing |
+| General scroll multiplier | Supported | Supported | Missing | Supported | TUI only |
+| Wheel binding to actions | Supported | Missing | Supported | Missing | Missing |
+| Linux scrollbar | N/A | Supported | Supported | Missing | N/A |
+| Web app scroll config | N/A | N/A | N/A | N/A | Missing |
 
 ## 3. Natural Scroll Inconsistency
 
